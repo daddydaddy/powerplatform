@@ -26,7 +26,8 @@ headers = {
 
 response = requests.get(
     "https://qiita.com/api/v2/authenticated_user/items",
-    headers=headers
+    headers=headers,
+    params={"per_page": 100},
 )
 
 response.raise_for_status()
