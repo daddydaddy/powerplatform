@@ -62,3 +62,10 @@ that covers the signed-in user.
   Each run consumes Copilot credits. Setting a low spending-policy limit is recommended.
 - 消費量がコスト管理画面に反映されるまで時間がかかる場合があります。
   Consumption may take some time to appear in the cost management screens.
+
+### 詳しい解説 / Detailed explanation
+
+セットアップ手順やつまずきポイントは、Qiitaの記事で詳しく説明しています。
+The setup steps and pitfalls are explained in detail in this Qiita article:
+
+https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749
